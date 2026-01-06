@@ -1,0 +1,294 @@
+:root {
+  --blue: #006eff;
+  --darkBlue: #12417e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.center {
+  text-align: center;
+  margin-bottom: 72px;
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+}
+
+.container,
+.adcontainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content {
+  width: 100%;
+  max-width: 300px;
+  min-width: 250px;
+  padding: 20px;
+  border-radius: 16px;
+  margin: 10px;
+  text-align: left;
+  font-size: 1.1rem;
+  box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  background: white;
+}
+.content h3 {
+  text-align: left;
+  color: var(--blue);
+}
+
+.arc {
+  width: 100%;
+  max-width: 200px;
+  height: 200px;
+  background: var(--blue);
+  border-radius: 20%;
+  object-fit: cover;
+  margin: 10px 0;
+}
+
+.content h3 .dash {
+  font-size: 2rem;
+  color: lightGray;
+}
+
+.ad {
+  text-align: center;
+  margin: 40px 0;
+  padding: 40px 20px;
+  background-color: var(--blue);
+  color: white;
+}
+
+.adcontent {
+  width: 100%;
+  max-width: 300px;
+  min-width: 250px;
+  padding: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 10px;
+}
+
+.ad .container {
+  padding-top: 64px;
+}
+
+.fa-checker {
+  color: white;
+  width: 64px;
+  margin: auto;
+  height: 64px;
+  background-color: var(--darkBlue);
+  border-radius: 100%;
+  font-size: 32px;
+  font-weight: 800;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.adcontent:nth-child(4) {
+  background: white;
+  box-shadow: 4px 4px 8px 10px white;
+  color: black;
+}
+
+.adcontent:nth-child(4) .fa-checker {
+  color: white;
+  background-color: var(--blue);
+}
+
+.vrmobile {
+  margin: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.how {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.how-right,
+.how-left {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+  margin: 10px 0;
+}
+
+.how-left h3,
+.how-right h3 {
+  text-align: left;
+}
+
+.cl-blue {
+  color: var(--blue);
+}
+
+.pr-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  gap: 10px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pr-header h3:nth-child(1) {
+  text-align: center;
+  margin: 0;
+}
+
+.pr-header h3:nth-child(2) {
+  text-align: center;
+  margin: 0;
+}
+
+.pr-header a {
+  text-decoration: none;
+}
+
+.pr-header a:visited {
+  color: var(--blue);
+}
+
+.properties {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 64px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Mobile styles */
+@media (max-width: 480px) {
+  .container,
+  .adcontainer {
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .content {
+    min-width: 200px;
+    padding: 15px;
+    font-size: 1rem;
+  }
+
+  .arc {
+    max-width: 150px;
+    height: 150px;
+  }
+
+  .adcontent {
+    min-width: 200px;
+    padding: 15px;
+    font-size: 1rem;
+  }
+
+  .how-right,
+  .how-left {
+    padding: 15px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Tablet styles */
+@media (min-width: 481px) and (max-width: 768px) {
+  .content {
+    min-width: 220px;
+  }
+
+  .adcontent {
+    min-width: 220px;
+  }
+
+  .pr-header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .pr-header h3:nth-child(1) {
+    text-align: left;
+  }
+
+  .pr-header h3:nth-child(2) {
+    text-align: right;
+  }
+}
+
+/* Desktop styles */
+@media (min-width: 769px) {
+  .vrmobile {
+    margin: 0;
+    max-width: 550px;
+    height: 350px;
+  }
+
+  .how {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .how-left,
+  .how-right {
+    width: 300px;
+    padding: 0;
+  }
+
+  .how-left,
+  .how-left h3 {
+    text-align: right;
+  }
+
+  .how-right {
+    order: +1;
+  }
+
+  .pr-header {
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 32px;
+  }
+
+  .pr-header h3:nth-child(1) {
+    text-align: left;
+  }
+
+  .pr-header h3:nth-child(2) {
+    text-align: right;
+  }
+}
